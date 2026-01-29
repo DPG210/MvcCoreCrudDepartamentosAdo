@@ -1,0 +1,16 @@
+﻿@model Departamento
+<h1>Update Departamento</h1>
+
+@if (Model != null)
+{
+    <form method="post">
+        <label>IdDepartamento</label><br />
+        <input type="text" name="iddepartamento" value="@Model.IdDepartamento" readonly class="form-control"  /><br />
+        <label>Nombre</label><br />
+        <input type="text" name="nombre" value="@Model.Nombre" class="form-control" /><br />
+        <label>Localidad</label><br />
+        <input type="text" name="localidad" value="@Model.Localidad" class="form-control" /><br />
+        <button>Update Departamento</button>
+    </form>
+}
+<a asp-controller="Departamentos" asp-action="Index" class="btn btn-light">Back Home</a>

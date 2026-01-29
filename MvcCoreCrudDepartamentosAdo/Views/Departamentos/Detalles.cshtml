@@ -1,0 +1,12 @@
+﻿@model Departamento
+<h1>Detalles Departamento</h1>
+
+
+    <label>IdDepartamento</label><br />
+    <input type="text" name="iddepartamento" value="@Model.IdDepartamento" readonly class="form-control"/><br />
+    <label>Nombre</label><br />
+    <input type="text" name="nombre" value="@Model.Nombre" class="form-control" /><br />
+    <label>Localidad</label><br />
+    <input type="text" name="localidad" value="@Model.Localidad" class="form-control" /><br />
+    
+    <a asp-controller="Departamentos" asp-action="Index" class="btn btn-light">Back Home</a>
